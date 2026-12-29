@@ -2,7 +2,7 @@
 # Site settings
 
 title: "Attic Ventures"
-description: "We create, invest in, and develop digital businesses."
+description: "Attic Ventures creates and invests in what's next."
 google_analytics: false
 robots: true
 
@@ -21,7 +21,6 @@ longitude: "-78.9043407"
 
 linkedin: "markgregoryjohnson"
 twitter: "atticventures"
-angelist: "attic-ventures"
 medium: "mgjohnson"
 
 # --------------------------------------------------
@@ -34,7 +33,7 @@ banner: /ui/img/graph/poster.jpg
 # --------------------------------------------------
 # the subpath of your site, e.g. /blog
 
-url: "http://atticventures.com"
+url: "https://www.atticventures.com"
 baseurl: ""
 
 # --------------------------------------------------

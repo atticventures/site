@@ -1,32 +1,19 @@
 .tiles {
 	@include flex-row;
-	@include flex-wrap(nowrap);
+	@include flex-wrap(wrap);
 	margin: 0 -1rem;
 	@include bookend;
-	overflow: hidden;
-	overflow-x: scroll;
 	padding: 2rem 0;
 	@include small {
 		margin-left: -9vw;
 		margin-right: -9vw;
-		@include flex-wrap(wrap);
 	}
-	@include touch { scroll-snap-type: x mandatory; }
-	@include scroll-hide;
 	.tile {
-		&:first-child { margin-left: auto; }
-		&:last-child { margin-right: auto; }
 		color: inherit;
-		scroll-snap-align: start;
 		display: block;
 		@include flex(0,0,25%);
 		@include max-phablet {
 			@include flex(0,0,50%);
-		}
-		@include small {
-			&:nth-child(1n+5) {
-				display: none;
-			}
 		}
 
 		.tile-content {
@@ -41,7 +28,31 @@
 					padding-bottom: percentage(9/16);
 				}
 				border-radius: 3px;
+				overflow: hidden;
 				@include shadow;
+			}
+			.tile-ribbon {
+				position: absolute;
+				top: 20px;
+				right: -32px;
+				width: 120px;
+				padding: 5px 0;
+				background: #2e7d32;
+				color: white;
+				font-size: 12px;
+				font-weight: 600;
+				line-height: 1;
+				letter-spacing: .04em;
+				text-align: center;
+				box-shadow: 0 1px 3px rgba(0,0,0,.35);
+				@include transform(rotate(45deg));
+				@include max-laptop {
+					top: 9px;
+					right: -27px;
+					width: 90px;
+					padding: 3px 0;
+					font-size: 10px;
+				}
 			}
 			.tile-body {
 				display: none;
@@ -58,25 +69,6 @@
 				@include transform(scale(1.07));
 				@include shadow(10px);
 			}
-		}
-	}
-	&-controls {
-		position: static;
-	}
-	&-control {
-		position: absolute;
-		top: 42.5%;
-		transform: translate(-50%,-50%);
-		@include active {
-			transform: translate(-50%,-50%) !important;
-		}
-		&-previous {
-			left: 0;
-			margin-left: -60px;
-		}
-		&-next {
-			left: 100%;
-			margin-left: 60px;
 		}
 	}
 }

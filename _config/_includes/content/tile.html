@@ -1,6 +1,6 @@
-<a href="{{include.link}}" rel="nofollow" target="_blank" title="{{include.title}} - {{include.desc}}" class="tile">
+<a href="{{include.link}}" rel="nofollow noopener" target="_blank" aria-label="{% if include.exited %}Read about the {{include.title}} acquisition{% else %}{{include.title}}, {{include.label}}{% endif %} (opens in a new tab)" title="{{include.title}} - {{include.desc}}" class="tile">
 	<div class="tile-content">
-		<div class="tile-graphic" data-bg="{{site.baseurl}}/ui/img/work/{{include.image}}"></div>
+		<div class="tile-graphic" data-bg="{{site.baseurl}}/ui/img/work/{{include.image}}">{% if include.exited %}<span class="tile-ribbon">Exited</span>{% endif %}</div>
 		<div class="tile-body">
 			<h5>{{include.title}}</h5>
 			<p>{{include.desc}}</p>
