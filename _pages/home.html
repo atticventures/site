@@ -118,7 +118,7 @@ tiles:
 					<h5>Connect</h5>
 					<div class="form">
 						<div class="btns">
-							{% if site.linkedin %}<a href="https://www.linkedin.com/in/{{site.linkedin}}" rel="nofollow" target="_blank" class="btn btn-faint btn-icon btn-linkedin" title="{{site.author}}, {{site.title}} on Linkedin"><strong class="hidden">{{site.author}}, {{site.title}} on Linkedin</strong></a>{% endif %}
+							{% if site.linkedin_company %}<a href="https://www.linkedin.com/company/{{site.linkedin_company}}/" rel="nofollow" target="_blank" class="btn btn-faint btn-icon btn-linkedin" title="{{site.title}} on LinkedIn"><strong class="hidden">{{site.title}} on LinkedIn</strong></a>{% endif %}
 							{% if site.twitter %}<a href="https://x.com/{{site.twitter}}" rel="nofollow" target="_blank" class="btn btn-faint btn-icon btn-x" title="{{site.author}}, {{site.title}} on X"><strong class="hidden">{{site.author}}, {{site.title}} on X</strong></a>{% endif %}
 							{% if site.medium %}<a href="https://medium.com/@{{site.medium}}" rel="nofollow" target="_blank" class="btn btn-faint btn-icon btn-medium" title="{{site.author}}, {{site.title}} on Medium"><strong class="hidden">{{site.author}}, {{site.title}} on Medium</strong></a>{% endif %}
 						</div>
